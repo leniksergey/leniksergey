@@ -25,9 +25,9 @@ Python backend developer specializing in building scalable web applications, RES
 
 Here are my key portfolio projects showcasing backend architecture, REST APIs, and database management:
 
-- **[CheckStock](https://github.com/leniksergey/checkstock-test)** (Python 3.12, FastAPI, PostgreSQL 16, psycopg 3, Docker Compose) — Warehouse inventory management prototype for FBS/FBO fulfillment workflows. Built with raw SQL queries, transactional stock reservation logic, and containerized deployment.
 - **[Megano](https://github.com/leniksergey/python-django-shop)** (Django, DRF, Vue.js, Celery, Redis) — Architectural design and backend development for an e-commerce platform. Integrated Vue.js frontend with RESTful APIs and set up background processing for notifications and orders.
 - **[VDKcity Telegram Bot](https://github.com/leniksergey/vdkcity-telegram-bot)** (Python, Peewee, SQLite, Docker) — Automated real-estate booking service. Designed booking calendar logic, database management, and synchronization with external booking sources.
+- **[CheckStock](https://github.com/leniksergey/checkstock-test)** (Python 3.12, FastAPI, PostgreSQL 16, psycopg 3, Docker Compose) — Warehouse inventory management prototype for FBS/FBO fulfillment workflows. Built with raw SQL queries, transactional stock reservation logic, and containerized deployment.
 - **[CRM System](https://github.com/leniksergey/crm)** (Django, PostgreSQL, Pytest) — Internal customer management system featuring custom authentication, role-based access control, and automated query optimization.
 - **[PromptFlow Web App](https://github.com/leniksergey/Flask-PromptFlow)** (Flask, Docker) — Web service designed for managing and orchestrating prompt execution workflows. Integrated test suites using Pytest.
 
